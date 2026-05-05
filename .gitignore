@@ -1,0 +1,12 @@
+Deep-Learning/
+Diabeties_retinopathy/
+Foundations/
+GEHC/
+KAN/
+MasterData/
+Predictive-Model/
+Resume/
+*.log
+node_modules/
+dist/
+*.pdf

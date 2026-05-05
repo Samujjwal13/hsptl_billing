@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "username": "admin",
+      "passwordHash": "$2a$10$vRAnd0HrjxAUMqbIG4KIsewCaLsKWUOnvQXGsZlQYxhs22jSOWmE6",
+      "role": "admin",
+      "createdAt": "2026-05-05T10:05:12.553Z"
+    },
+    {
+      "id": "u-cashier",
+      "username": "cashier",
+      "passwordHash": "$2a$10$E1Nneg5YJ7iPJVQ3ubFabuuvUDyKi7c9Yq/OizMRcobobBeje4hEa",
+      "role": "cashier",
+      "createdAt": "2026-05-05T10:05:12.553Z"
+    },
+    {
+      "id": "u-doctor",
+      "username": "doctor",
+      "passwordHash": "$2a$10$St788.Y8uu9Oo/GgdvhbrOLoezm2hRjfmFb9oKPFyMUDmsGkRevg2",
+      "role": "doctor",
+      "createdAt": "2026-05-05T10:05:12.553Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "87e5b864-a145-4284-97b6-de17ee1b2022",
+      "name": "Samujjwal",
+      "age": 32,
+      "gender": "male",
+      "mobile": "9557729840",
+      "address": "Dhampur",
+      "medicalHistory": "no record ",
+      "createdAt": "2026-05-05T10:10:45.479Z"
+    }
+  ],
+  "bills": [
+    {
+      "id": "7db04315-d317-446c-9ca2-290ff17c6b94",
+      "billType": "OPD",
+      "patientId": null,
+      "patientName": "",
+      "totalAmount": 0,
+      "generatedAt": "2026-05-05T10:08:51.980Z",
+      "metadata": {
+        "services": []
+      }
+    },
+    {
+      "id": "e5759d44-334f-40b4-9092-112a126d22e6",
+      "billType": "OPD",
+      "patientId": "12345",
+      "patientName": "Samujjwal",
+      "totalAmount": 1000,
+      "generatedAt": "2026-05-05T10:09:29.420Z",
+      "metadata": {
+        "services": [
+          {
+            "serviceName": "service_test",
+            "amount": 1000
+          }
+        ]
+      }
+    },
+    {
+      "id": "a24fb102-278f-4129-ad82-8a2a6208bb01",
+      "billType": "OPD",
+      "patientId": "12345",
+      "patientName": "Samujjwal",
+      "totalAmount": 0,
+      "generatedAt": "2026-05-05T10:11:34.485Z",
+      "metadata": {
+        "services": []
+      }
+    }
+  ],
+  "billItems": [
+    {
+      "id": "ec761936-11e5-42d9-a841-b3f52c3a418b",
+      "billId": "e5759d44-334f-40b4-9092-112a126d22e6",
+      "itemName": "service_test",
+      "amount": 1000,
+      "itemType": "OPD_SERVICE"
+    }
+  ]
+}

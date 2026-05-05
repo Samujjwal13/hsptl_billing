@@ -1,0 +1,53 @@
+trigger:
+  branches:
+    include:
+      - main
+      - master
+
+variables:
+  imageName: 'hsptl-billing-app'
+  registryName: 'your-acr-name.azurecr.io'
+  acrServiceConnection: 'YOUR_ACR_SERVICE_CONNECTION'
+  azureSubscription: 'YOUR_AZURE_SERVICE_CONNECTION'
+  webAppName: 'YOUR_WEBAPP_NAME'
+
+stages:
+- stage: Build
+  displayName: Build Docker image
+  jobs:
+  - job: BuildAndPush
+    displayName: Build and push container
+    pool:
+      vmImage: ubuntu-latest
+    steps:
+    - checkout: self
+    - task: Docker@2
+      displayName: Build and push Docker image to ACR
+      inputs:
+        command: buildAndPush
+        containerRegistry: $(acrServiceConnection)
+        repository: $(registryName)/$(imageName)
+        Dockerfile: hsptl_billing/Dockerfile
+        buildContext: $(Build.SourcesDirectory)/hsptl_billing
+        tags: |
+          $(Build.BuildId)
+
+- stage: Deploy
+  displayName: Deploy to Azure
+  dependsOn: Build
+  jobs:
+  - deployment: DeployToWebApp
+    displayName: Deploy container to Azure Web App
+    environment: 'production'
+    pool:
+      vmImage: ubuntu-latest
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - task: AzureWebAppContainer@1
+            displayName: Deploy Docker image to Azure Web App
+            inputs:
+              azureSubscription: $(azureSubscription)
+              appName: $(webAppName)
+              imageName: $(registryName)/$(imageName):$(Build.BuildId)
