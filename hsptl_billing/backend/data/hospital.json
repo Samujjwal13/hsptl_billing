@@ -72,6 +72,193 @@
       "metadata": {
         "services": []
       }
+    },
+    {
+      "id": "03684dec-b752-4651-9856-6b0931b2a954",
+      "billType": "OPD",
+      "receiptNo": "REC-1001",
+      "uhid": "UH12345",
+      "opId": "OPD-6789",
+      "dateTime": "5/8/2026, 7:58:34 PM",
+      "tpaCategory": "NA",
+      "paymentMode": "Cash",
+      "department": "GENERAL MEDICINE",
+      "doctor": "DR. ASHOK",
+      "ageDob": "22Y 1M 20D",
+      "genderMobile": "Male / 8785665445",
+      "softwareUser": "Soft",
+      "address": "NOIDA",
+      "patientId": "PAT-123",
+      "patientName": "Raj Kumar",
+      "totalAmount": 750,
+      "generatedAt": "2026-05-08T14:28:34.872Z",
+      "metadata": {
+        "services": [
+          {
+            "serviceName": "Consultation Fee",
+            "amount": 500
+          },
+          {
+            "serviceName": "Medicine Charges",
+            "amount": 250
+          }
+        ]
+      }
+    },
+    {
+      "id": "d83c20fe-b538-4cd6-9918-282d51db94f0",
+      "billType": "OPD",
+      "receiptNo": "REC-1001",
+      "uhid": "UH12345",
+      "opId": "OPD-6789",
+      "dateTime": "5/8/2026, 7:59:57 PM",
+      "tpaCategory": "NA",
+      "paymentMode": "Cash",
+      "department": "GENERAL MEDICINE",
+      "doctor": "ASHOK",
+      "ageDob": "22Y 1M 20D",
+      "genderMobile": "Male / 8785665445",
+      "softwareUser": "Soft",
+      "address": "NOIDA",
+      "patientId": "PAT-123",
+      "patientName": "Raj Kumar",
+      "totalAmount": 500,
+      "generatedAt": "2026-05-08T14:30:03.321Z",
+      "metadata": {
+        "services": [
+          {
+            "serviceName": "Consultation Fee",
+            "amount": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "efcd53fa-9c7a-4da5-9443-ba42409fd553",
+      "billType": "OPD",
+      "receiptNo": "REC-1001",
+      "uhid": "UH12345",
+      "opId": "OPD-6789",
+      "dateTime": "5/8/2026, 8:05:22 PM",
+      "tpaCategory": "NA",
+      "paymentMode": "Cash",
+      "department": "GENERAL MEDICINE",
+      "doctor": "DR. ASHOK",
+      "ageDob": "22Y 1M 20D",
+      "genderMobile": "Male / 8785665445",
+      "softwareUser": "Soft",
+      "address": "NOIDA",
+      "patientId": "PAT-123",
+      "patientName": "Raj Kumar",
+      "totalAmount": 750,
+      "generatedAt": "2026-05-08T14:35:22.543Z",
+      "metadata": {
+        "services": [
+          {
+            "serviceName": "Consultation Fee",
+            "amount": 500
+          },
+          {
+            "serviceName": "Medicine Charges",
+            "amount": 250
+          }
+        ]
+      }
+    },
+    {
+      "id": "1ca5a8fa-874a-4748-82a4-f49f15f2cf75",
+      "billType": "OPD",
+      "receiptNo": "REC-1001",
+      "uhid": "UH12345",
+      "opId": "OPD-6789",
+      "dateTime": "5/9/2026, 5:35:40 AM",
+      "tpaCategory": "NA",
+      "paymentMode": "Cash",
+      "department": "GENERAL MEDICINE",
+      "doctor": "DR. ASHOK",
+      "ageDob": "22Y 1M 20D",
+      "genderMobile": "Male / 8785665445",
+      "softwareUser": "Soft",
+      "address": "NOIDA",
+      "patientId": "PAT-123",
+      "patientName": "Raj Kumar",
+      "totalAmount": 750,
+      "generatedAt": "2026-05-09T00:05:40.526Z",
+      "metadata": {
+        "services": [
+          {
+            "serviceName": "Consultation Fee",
+            "amount": 500
+          },
+          {
+            "serviceName": "Medicine Charges",
+            "amount": 250
+          }
+        ]
+      }
+    },
+    {
+      "id": "56c7f096-d99c-4559-9dc2-d6643cd1e0cb",
+      "billType": "OPD",
+      "receiptNo": "REC-2002",
+      "uhid": "UH54321",
+      "opId": "OPD-4321",
+      "dateTime": "5/9/2026, 5:49:01 AM",
+      "tpaCategory": "NA",
+      "paymentMode": "Mixed",
+      "paymentStatus": "Completed",
+      "department": "GENERAL MEDICINE",
+      "doctor": "DR. MEERA",
+      "ageDob": "30Y 0M 5D",
+      "genderMobile": "Female / 9123456780",
+      "softwareUser": "Soft",
+      "address": "Noida",
+      "patientId": "PAT-456",
+      "patientName": "Sita Sharma",
+      "totalAmount": 800,
+      "generatedAt": "2026-05-09T00:19:01.910Z",
+      "upiPayment": {
+        "paymentRequestId": "0124c501-57ee-43e4-803a-a9f52fbcb102",
+        "payerVpa": "sita@upi",
+        "transactionId": "TXNUPI12345",
+        "amount": 500,
+        "receivedAt": "2026-05-09T00:19:01.931Z"
+      },
+      "payments": [
+        {
+          "mode": "UPI",
+          "amount": 500,
+          "status": "Completed",
+          "details": {
+            "paymentRequestId": "0124c501-57ee-43e4-803a-a9f52fbcb102",
+            "payerVpa": "sita@upi",
+            "transactionId": "TXNUPI12345",
+            "receivedAt": "2026-05-09T00:19:01.931Z"
+          },
+          "createdAt": "2026-05-09T00:19:01.919Z"
+        },
+        {
+          "mode": "Cash",
+          "amount": 300,
+          "status": "Completed",
+          "details": {
+            "receivedAt": "2026-05-09T00:19:01.940Z"
+          },
+          "createdAt": "2026-05-09T00:19:01.942Z"
+        }
+      ],
+      "metadata": {
+        "services": [
+          {
+            "serviceName": "Consultation Fee",
+            "amount": 500
+          },
+          {
+            "serviceName": "Medicines",
+            "amount": 300
+          }
+        ]
+      }
     }
   ],
   "billItems": [
@@ -80,6 +267,69 @@
       "billId": "e5759d44-334f-40b4-9092-112a126d22e6",
       "itemName": "service_test",
       "amount": 1000,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "3681c995-271d-46d1-99a6-93f9586903ad",
+      "billId": "03684dec-b752-4651-9856-6b0931b2a954",
+      "itemName": "Consultation Fee",
+      "amount": 500,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "3474fedc-d5d2-479f-9253-1e4b19e3f81e",
+      "billId": "03684dec-b752-4651-9856-6b0931b2a954",
+      "itemName": "Medicine Charges",
+      "amount": 250,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "3db7ed3a-8995-405f-af2e-920030e81f39",
+      "billId": "d83c20fe-b538-4cd6-9918-282d51db94f0",
+      "itemName": "Consultation Fee",
+      "amount": 500,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "f8dfcbfd-db03-4562-8e2a-7b26230a7c25",
+      "billId": "efcd53fa-9c7a-4da5-9443-ba42409fd553",
+      "itemName": "Consultation Fee",
+      "amount": 500,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "be7683a1-8c54-4f54-811c-1edbe10e2312",
+      "billId": "efcd53fa-9c7a-4da5-9443-ba42409fd553",
+      "itemName": "Medicine Charges",
+      "amount": 250,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "6d818072-7ccf-4997-807a-3b537637e9e9",
+      "billId": "1ca5a8fa-874a-4748-82a4-f49f15f2cf75",
+      "itemName": "Consultation Fee",
+      "amount": 500,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "0c581a3b-0d73-41b1-ba4f-e7046db138ff",
+      "billId": "1ca5a8fa-874a-4748-82a4-f49f15f2cf75",
+      "itemName": "Medicine Charges",
+      "amount": 250,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "da7b7c78-e6c9-4446-ae13-8e2a2fe25c4b",
+      "billId": "56c7f096-d99c-4559-9dc2-d6643cd1e0cb",
+      "itemName": "Consultation Fee",
+      "amount": 500,
+      "itemType": "OPD_SERVICE"
+    },
+    {
+      "id": "ed71d2d9-d304-4635-923c-a19c6b51b83c",
+      "billId": "56c7f096-d99c-4559-9dc2-d6643cd1e0cb",
+      "itemName": "Medicines",
+      "amount": 300,
       "itemType": "OPD_SERVICE"
     }
   ]
